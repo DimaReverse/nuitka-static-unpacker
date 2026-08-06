@@ -1,5 +1,26 @@
 <div align="center">
 
+<a href="https://github.com/DimaReverse/nuitka-revenant">
+  <img src="https://img.shields.io/badge/STATUS-OUTDATED-red?style=for-the-badge" alt="Outdated — use Nuitka Revenant">
+</a>
+
+### ⚠️ THIS PROJECT IS OUTDATED
+
+**This repository is kept online for historical reference, but it is no longer the recommended version.**
+
+## ➜ [Use the new REVENANT decompiler](https://github.com/DimaReverse/nuitka-revenant)
+
+**REVENANT provides newer static native-to-Python source recovery, better reconstruction, auditable output and continued development.**
+
+</div>
+
+> [!CAUTION]
+> **You are reading the documentation for the old Nuitka Static Unpacker.** For the latest and significantly improved version, go to **[DimaReverse/nuitka-revenant](https://github.com/DimaReverse/nuitka-revenant)**.
+
+---
+
+<div align="center">
+
 ```
  _   _       _ _   _         _ _          _             
 | \ | |_   _(_) |_| | ____ _| (_)______ _| |_ ___  _ __ 
@@ -14,7 +35,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![Lines](https://img.shields.io/badge/lines%20of%20code-10%2C000%2B-orange?style=flat-square)](nuitka_decompiler.py)
 [![Nuitka](https://img.shields.io/badge/nuitka-1.x%20–%204.0-purple?style=flat-square)](https://nuitka.net)
-[![Status](https://img.shields.io/badge/status-active%20research-brightgreen?style=flat-square)]()
+[![Status](https://img.shields.io/badge/status-outdated-red?style=flat-square)](https://github.com/DimaReverse/nuitka-revenant)
 
 *Analyze authorized Nuitka-compiled Python binaries and extract constants, module metadata, and bytecode artifacts — with a single script.*
 
