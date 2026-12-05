@@ -39,6 +39,9 @@
 
 *Analyze authorized Nuitka-compiled Python binaries and extract constants, module metadata, and bytecode artifacts — with a single script.*
 
+
+
+
 </div>
 
 ---
@@ -668,9 +671,16 @@ MIT — see [`LICENSE`](LICENSE).
 </div>
 
 ---
+<div align="center">
+Related repositories in the same open-source Nuitka static analysis suite (MIT-licensed):
+- https://github.com/DimaReverse/nuitka-revenant
+- https://github.com/DimaReverse/hexpyrion
+- https://github.com/DimaReverse/nuitka-themida-unpacker
+- https://github.com/DimaReverse/tocorator
 
+All tools are strictly maintained for defensive malware triage, security research, and authorized software auditing, with explicit SECURITY.md and ETHICS.md policies and zero dynamic execution of untrusted binaries.
 ## Star History
-
+</div>
 <a href="https://www.star-history.com/?repos=DimaReverse%2Fnuitka-static-unpacker&type=date&legend=top-left">
  <picture>
    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=DimaReverse/nuitka-static-unpacker&type=date&theme=dark&legend=top-left" />
